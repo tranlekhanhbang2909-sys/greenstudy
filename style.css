@@ -1,306 +1,221 @@
 body {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f6f8f3;
+    background-color: #f4f7ef;
     color: #2f3b32;
-    line-height: 1.5;
+    line-height: 1.55;
+}
+
+.khung-trang {
+    width: 980px;
+    margin: 12px auto;
+    background-color: #ffffff;
+    border: 2px solid #52785b;
+}
+
+.tieu-de-trang {
+    background-color: #f2b705;
+    color: #1f2933;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-bottom: 1px solid #52785b;
 }
 
 #header {
-    background-color: #ffffff;
-    border-bottom: 2px solid #dce8d8;
-    padding: 10px 14px;
-    text-align: center;
+    background-color: #52785b;
+    color: #ffffff;
+    padding: 10px 16px;
 }
 
 .logo {
-    width: 46px;
-    height: 46px;
-    object-fit: cover;
-    vertical-align: middle;
+    width: 54px;
+    height: 54px;
     border-radius: 50%;
-    border: 2px solid #3f6649;
+    border: 2px solid #ffffff;
     background-color: #ffffff;
+    vertical-align: middle;
 }
 
 .header-text {
     display: inline-block;
     vertical-align: middle;
-    text-align: left;
-    margin-left: 10px;
+    margin-left: 12px;
 }
 
 .site-name {
     display: block;
-    font-size: 18px;
+    font-size: 20px;
     font-weight: bold;
-    color: #2d5237;
-    line-height: 1.15;
 }
 
 .site-slogan {
     display: block;
-    font-size: 12px;
-    color: #5c7563;
+    font-size: 13px;
+    color: #dcebd9;
+}
+
+.banner img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
 }
 
 #menu {
-    background-color: #3f6649;
-    text-align: center;
-    padding: 9px 10px;
+    background-color: #dcebd9;
+    padding: 10px 14px;
+    border-top: 1px solid #52785b;
+    border-bottom: 1px solid #52785b;
 }
 
 #menu a {
-    color: #ffffff;
+    color: #274b31;
     text-decoration: none;
-    margin: 0 10px;
-    font-size: 13px;
     font-weight: bold;
+    margin-right: 18px;
 }
 
 #menu a:hover {
     text-decoration: underline;
 }
 
-.banner {
-    width: 96%;
-    margin: 10px auto 0;
-    background-color: #ffffff;
-    border: 1px solid #d7e4d3;
-    overflow: hidden;
-}
-
-.banner .anh-full {
+.bang-bo-cuc {
     width: 100%;
-    height: auto;
-    max-height: 220px;
-    object-fit: cover;
-    display: block;
-    margin: 0;
+    border-collapse: collapse;
+    table-layout: fixed;
 }
 
-.highlight-strip {
-    width: 96%;
-    margin: 10px auto;
-    background-color: #ffffff;
-    border: 1px solid #d7e4d3;
-    padding: 8px 6px;
-    box-sizing: border-box;
-    text-align: center;
-    font-size: 0;
-}
-
-.strip-item {
-    display: inline-block;
-    width: 23%;
-    margin: 0 1%;
-    padding: 6px 4px;
-    box-sizing: border-box;
-    vertical-align: top;
-    font-size: 11px;
-    background-color: #f4f8f2;
-    border: 1px solid #e2ece0;
-}
-
-.strip-item strong {
-    display: block;
-    color: #2d5237;
-    font-size: 12px;
-}
-
-/* 3 COT NAM NGANG */
-.container {
-    width: 96%;
-    margin: 10px auto 16px;
-    overflow: hidden;
-}
-
-.left,
-.center,
-.right {
-    float: left;
-    box-sizing: border-box;
-    background-color: #ffffff;
-    border: 1px solid #d7e4d3;
-    padding: 10px;
-    text-align: left;
-    font-size: 13px;
-}
-
-.left {
+.cot-trai {
     width: 21%;
-    margin-right: 1.5%;
-}
-
-.center {
-    width: 53%;
-    margin-right: 1.5%;
-}
-
-.right {
-    width: 23%;
-    margin-right: 0;
-}
-
-.left ul {
-    list-style-type: none;
-    padding-left: 0;
-    margin: 6px 0 12px;
-}
-
-.left li {
-    display: block;
-    margin-bottom: 6px;
-    padding: 5px 7px;
-    background-color: #eef5ec;
-    border: 1px solid #cfe0cb;
-    font-size: 12px;
-}
-
-.left a,
-.news a,
-.right a {
-    color: #2d5237;
-    text-decoration: none;
-}
-
-.left a:hover,
-.news a:hover,
-.right a:hover {
-    text-decoration: underline;
-}
-
-.news {
-    border: 1px solid #e2ece0;
-    background-color: #fcfdfb;
-    padding: 10px;
-    margin-bottom: 12px;
-}
-
-.btn-link {
-    display: inline-block;
-    margin-top: 6px;
-    padding: 5px 10px;
-    background-color: #3f6649;
-    color: #ffffff !important;
-    font-size: 12px;
-    font-weight: bold;
-    text-decoration: none !important;
-}
-
-.feature {
-    display: block;
-    width: 100%;
-    padding: 7px;
-    margin-bottom: 10px;
-    box-sizing: border-box;
-    background-color: #fcfdfb;
-    border: 1px solid #e2ece0;
-    font-size: 12px;
-}
-
-.feature .anh-full {
-    height: 85px;
-    max-height: 85px;
-    object-fit: cover;
-    margin-bottom: 5px;
-}
-
-.feature h3 {
-    font-size: 13px;
-    margin: 3px 0;
-}
-
-.feature p {
-    margin: 0;
-    font-size: 11px;
-    color: #4b5c50;
-}
-
-.right-more {
-    display: block;
-    font-size: 12px;
-    font-weight: bold;
-    margin-top: 4px;
-}
-
-#main {
-    width: 94%;
-    margin: 14px auto;
-}
-
-.noidung {
-    background-color: #ffffff;
-    border: 1px solid #d7e4d3;
-    padding: 14px;
-    margin-bottom: 14px;
-}
-
-h2 {
-    color: #2d5237;
-    margin-top: 0;
-    margin-bottom: 8px;
-    font-size: 15px;
-    border-bottom: 2px solid #dce8d8;
-    padding-bottom: 4px;
-}
-
-h3 {
-    color: #2d5237;
-    margin: 6px 0;
+    vertical-align: top;
+    padding: 12px;
+    border-right: 1px solid #9bb6a0;
+    background-color: #fafcf9;
     font-size: 14px;
 }
 
-p {
-    margin: 0 0 7px;
+.cot-giua {
+    width: 54%;
+    vertical-align: top;
+    padding: 12px;
+    border-right: 1px solid #9bb6a0;
+    font-size: 14px;
 }
 
-.anh-full {
+.cot-phai {
+    width: 25%;
+    vertical-align: top;
+    padding: 12px;
+    background-color: #fafcf9;
+    font-size: 14px;
+}
+
+.cot-trai h2,
+.cot-giua h2,
+.cot-phai h2 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    color: #2d5237;
+    border-bottom: 1px solid #cfe0cb;
+    padding-bottom: 4px;
+}
+
+.cot-trai ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 14px;
+}
+
+.cot-trai li {
+    padding: 5px 0;
+    border-bottom: 1px dashed #c8dec8;
+}
+
+.cot-trai a,
+.cot-giua a,
+.cot-phai a {
+    color: #274b31;
+    text-decoration: none;
+}
+
+.cot-trai a:hover,
+.cot-giua a:hover,
+.cot-phai a:hover {
+    text-decoration: underline;
+}
+
+.bai-viet {
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #d5e5d2;
+}
+
+.bai-viet:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.bai-viet img,
+.the-phai img {
     width: 100%;
-    height: auto;
-    max-height: 190px;
+    height: 150px;
     object-fit: cover;
     display: block;
-    margin-bottom: 7px;
+    margin-bottom: 8px;
 }
 
-/* GIU NGUYEN CHAN TRANG 2 COT */
-#footer {
-    clear: both;
+.the-phai {
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #d5e5d2;
+}
+
+.the-phai:last-of-type {
+    border-bottom: none;
+}
+
+.xem-them {
+    font-weight: bold;
+    text-decoration: underline !important;
+}
+
+.chan-trang {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
     background-color: #52785b;
     color: #ffffff;
-    padding: 12px 16px;
-    margin-top: 15px;
-    font-size: 0;
-    text-align: center;
+    border-top: 1px solid #315b3c;
 }
 
-.footer-left,
-.footer-right {
-    display: inline-block;
-    width: 49%;
+.chan-trai {
+    width: 55%;
     vertical-align: top;
-    text-align: left;
-    box-sizing: border-box;
-    font-size: 13px;
-    padding: 6px 12px;
-}
-
-.footer-left {
+    padding: 12px 16px;
     border-right: 1px solid rgba(255, 255, 255, 0.35);
+    font-size: 13px;
 }
 
-#footer p {
+.chan-phai {
+    width: 45%;
+    vertical-align: top;
+    padding: 12px 16px;
+    font-size: 13px;
+}
+
+.chan-trang p {
     margin: 3px 0;
 }
 
-#footer a {
+.chan-trang a {
     color: #ffffff;
     text-decoration: none;
 }
 
-#footer a:hover {
+.chan-trang a:hover {
     text-decoration: underline;
 }
