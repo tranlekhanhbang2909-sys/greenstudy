@@ -53,20 +53,19 @@ body {
     text-align: center;
     padding: 15px 0;
 }
-
 .left, .center, .right {
     display: inline-block;
     vertical-align: top;
     text-align: left;
-    padding: 15px;
+    padding: 12px;
     background-color: #ffffff;
     border: 1px solid #d5e5d2;
-    margin: 0 4px;
+    margin: 0 0.5%;
     box-sizing: border-box;
 }
 
 .left { width: 20%; }
-.center { width: 56%; }
+.center { width: 54%; }
 .right { width: 22%; }
 
     padding-left: 0;
