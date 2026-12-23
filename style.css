@@ -3,26 +3,25 @@ body {
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f7ef;
-    color: #333333;
-    line-height: 1.5;
+    background-color: #f6f8f3;
+    color: #2f3b32;
+    line-height: 1.55;
 }
 
 #header {
-    background-color: #52785b;
-    color: #ffffff;
+    background-color: #ffffff;
+    border-bottom: 2px solid #dce8d8;
+    padding: 10px 14px;
     text-align: center;
-    padding: 10px 15px;
-    font-size: 0;
 }
 
 .logo {
-    width: 64px;
-    height: 64px;
+    width: 46px;
+    height: 46px;
     object-fit: cover;
     vertical-align: middle;
     border-radius: 50%;
-    border: 2px solid #ffffff;
+    border: 2px solid #3f6649;
     background-color: #ffffff;
 }
 
@@ -30,45 +29,34 @@ body {
     display: inline-block;
     vertical-align: middle;
     text-align: left;
-    margin-left: 12px;
+    margin-left: 10px;
 }
 
 .site-name {
     display: block;
-    font-size: 22px;
+    font-size: 18px;
     font-weight: bold;
-    letter-spacing: 1px;
-    line-height: 1.2;
+    color: #2d5237;
+    line-height: 1.15;
 }
 
 .site-slogan {
     display: block;
-    font-size: 14px;
-    color: #dcebd9;
-    margin-top: 2px;
-}
-
-.banner {
-    background-color: #b9d2b4;
-    text-align: center;
-}
-
-.banner .anh-full {
-    max-height: 300px;
-    object-fit: cover;
-    margin-bottom: 0;
+    font-size: 12px;
+    color: #5c7563;
 }
 
 #menu {
-    background-color: #dcebd9;
+    background-color: #3f6649;
     text-align: center;
-    padding: 12px 15px;
+    padding: 9px 10px;
 }
 
 #menu a {
-    color: #315b3c;
+    color: #ffffff;
     text-decoration: none;
-    margin: 0 15px;
+    margin: 0 10px;
+    font-size: 13px;
     font-weight: bold;
 }
 
@@ -76,40 +64,92 @@ body {
     text-decoration: underline;
 }
 
-.container {
-    width: 96%;
-    margin: 0 auto;
-    padding: 15px 0;
+.banner {
+    width: 94%;
+    margin: 12px auto 0;
+    background-color: #ffffff;
+    border: 1px solid #d7e4d3;
+    overflow: hidden;
+}
+
+.banner .anh-full {
+    width: 100%;
+    height: auto;
+    max-height: 220px;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+}
+
+.highlight-strip {
+    width: 94%;
+    margin: 10px auto;
+    background-color: #ffffff;
+    border: 1px solid #d7e4d3;
+    padding: 8px 6px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 0;
+}
+
+.strip-item {
+    display: inline-block;
+    width: 48%;
+    margin: 4px 1%;
+    padding: 6px 4px;
+    box-sizing: border-box;
+    vertical-align: top;
+    font-size: 12px;
+    background-color: #f4f8f2;
+    border: 1px solid #e2ece0;
+}
+
+.strip-item strong {
+    display: block;
+    color: #2d5237;
+    font-size: 13px;
+}
+
+.container,
+#main {
+    width: 94%;
+    margin: 10px auto 16px;
+    box-sizing: border-box;
 }
 
 .left,
 .center,
-.right {
+.right,
+.noidung {
     display: block;
     width: 100%;
-    text-align: left;
-    padding: 12px;
-    background-color: #ffffff;
-    border: 1px solid #d5e5d2;
-    margin-bottom: 14px;
     box-sizing: border-box;
-    font-size: 16px;
+    background-color: #ffffff;
+    border: 1px solid #d7e4d3;
+    padding: 14px;
+    margin-bottom: 14px;
+    text-align: left;
 }
 
 .left ul {
     list-style-type: none;
     padding-left: 0;
+    margin: 6px 0 12px;
 }
 
 .left li {
-    padding: 6px 0;
-    border-bottom: 1px dashed #c8dec8;
+    display: inline-block;
+    margin: 4px 6px 4px 0;
+    padding: 4px 9px;
+    background-color: #eef5ec;
+    border: 1px solid #cfe0cb;
+    font-size: 13px;
 }
 
 .left a,
 .news a,
 .right a {
-    color: #315b3c;
+    color: #2d5237;
     text-decoration: none;
 }
 
@@ -120,49 +160,100 @@ body {
 }
 
 .news {
-    border-bottom: 1px solid #d5e5d2;
-    padding-bottom: 15px;
-    margin-bottom: 15px;
+    border: 1px solid #e2ece0;
+    background-color: #fcfdfb;
+    padding: 12px;
+    margin-bottom: 14px;
 }
 
-.news a {
+.btn-link {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 5px 11px;
+    background-color: #3f6649;
+    color: #ffffff !important;
+    font-size: 13px;
     font-weight: bold;
+    text-decoration: none !important;
+}
+
+.right {
+    font-size: 0;
+    text-align: center;
+}
+
+.right h2 {
+    text-align: left;
+    font-size: 18px;
 }
 
 .feature {
-    margin-bottom: 15px;
+    display: inline-block;
+    width: 48%;
+    margin: 0 1% 12px;
+    padding: 8px;
+    box-sizing: border-box;
+    vertical-align: top;
+    text-align: left;
+    background-color: #fcfdfb;
+    border: 1px solid #e2ece0;
+    font-size: 13px;
 }
 
-#main {
-    width: 94%;
-    margin: 0 auto;
-    padding: 20px 0;
+.feature .anh-full {
+    height: 110px;
+    max-height: 110px;
+    object-fit: cover;
+    margin-bottom: 6px;
+}
+
+.feature h3 {
+    font-size: 14px;
+    margin: 4px 0;
+}
+
+.feature p {
+    margin: 0;
+    font-size: 12px;
+    color: #4b5c50;
+}
+
+.right-more {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 4px;
 }
 
 h2 {
-    color: #52785b;
+    color: #2d5237;
     margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 18px;
+    border-bottom: 2px solid #dce8d8;
+    padding-bottom: 4px;
 }
 
 h3 {
-    color: #315b3c;
+    color: #2d5237;
+    margin: 6px 0;
+    font-size: 16px;
 }
 
-.noidung {
-    background-color: #ffffff;
-    padding: 20px;
-    margin-bottom: 20px;
-    border: 1px solid #d5e5d2;
+p {
+    margin: 0 0 8px;
 }
 
 .anh-full {
     width: 100%;
     height: auto;
-    max-height: 240px;
+    max-height: 210px;
+    object-fit: cover;
     display: block;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
+/* GIỮ NGUYÊN CHÂN TRANG 2 CỘT */
 #footer {
     background-color: #52785b;
     color: #ffffff;
@@ -198,40 +289,4 @@ h3 {
 
 #footer a:hover {
     text-decoration: underline;
-}
-
-form {
-    background-color: #ffffff;
-    border: 1px solid #d5e5d2;
-    padding: 15px;
-    margin-top: 15px;
-    box-sizing: border-box;
-}
-
-form label {
-    display: block;
-    margin-top: 10px;
-    font-weight: bold;
-}
-
-form input[type="text"],
-form input[type="email"],
-form select,
-form textarea {
-    width: 100%;
-    padding: 8px;
-    margin-top: 4px;
-    border: 1px solid #b9d2b4;
-    box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-form button,
-form input[type="submit"] {
-    margin-top: 12px;
-    padding: 8px 16px;
-    background-color: #52785b;
-    color: #ffffff;
-    border: none;
-    cursor: pointer;
 }
