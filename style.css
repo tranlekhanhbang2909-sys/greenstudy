@@ -55,19 +55,20 @@ body {
 }
 
 .left, .center, .right {
-    display: block;
-    width: 100%;
+    display: inline-block;
+    vertical-align: top;
     text-align: left;
     padding: 15px;
     background-color: #ffffff;
     border: 1px solid #d5e5d2;
-    margin: 0 0 12px 0;
+    margin: 0 4px;
     box-sizing: border-box;
 }
 
+.left { width: 20%; }
+.center { width: 56%; }
+.right { width: 22%; }
 
-.left ul {
-    list-style-type: none;
     padding-left: 0;
 }
 
