@@ -17,8 +17,9 @@ body {
 }
 
 .logo {
-    max-height: 64px;
-    width: auto;
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
     vertical-align: middle;
     border-radius: 50%;
     border: 2px solid #ffffff;
@@ -78,26 +79,22 @@ body {
 .container {
     width: 96%;
     margin: 0 auto;
-    text-align: center;
     padding: 15px 0;
-    font-size: 0;
 }
 
-.left, .center, .right {
-    display: inline-block;
-    vertical-align: top;
+.left,
+.center,
+.right {
+    display: block;
+    width: 100%;
     text-align: left;
     padding: 12px;
     background-color: #ffffff;
     border: 1px solid #d5e5d2;
-    margin: 0 1%;
+    margin-bottom: 14px;
     box-sizing: border-box;
     font-size: 16px;
 }
-
-.left { width: 20%; }
-.center { width: 54%; }
-.right { width: 22%; }
 
 .left ul {
     list-style-type: none;
@@ -178,6 +175,7 @@ h3 {
 .footer-left,
 .footer-right {
     display: inline-block;
+    width: 49%;
     vertical-align: top;
     text-align: left;
     box-sizing: border-box;
@@ -186,12 +184,7 @@ h3 {
 }
 
 .footer-left {
-    width: 52%;
     border-right: 1px solid rgba(255, 255, 255, 0.35);
-}
-
-.footer-right {
-    width: 46%;
 }
 
 #footer p {
