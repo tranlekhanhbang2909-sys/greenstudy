@@ -7,6 +7,12 @@ body {
   line-height: 1.6;
 }
 
+.khung-trang {
+  width: 100%;
+  background-color: #ffffff;
+}
+
+/* Phần đầu: Logo ngang hàng với tên trang và slogan */
 #header {
   background-color: #52785b;
   color: #ffffff;
@@ -14,12 +20,38 @@ body {
   padding: 16px;
 }
 
+.logo {
+  width: 72px;
+  height: auto;
+  vertical-align: middle;
+}
+
+.header-text {
+  display: inline-block;
+  vertical-align: middle;
+  text-align: left;
+  margin-left: 12px;
+}
+
+.site-name {
+  display: block;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.site-slogan {
+  display: block;
+  font-size: 14px;
+}
+
+/* Banner */
 .banner img {
   width: 100%;
-  height: 220px;
+  height: auto;
   display: block;
 }
 
+/* Thanh Menu */
 #menu {
   background-color: #dcebd9;
   text-align: center;
@@ -32,105 +64,113 @@ body {
   color: #24472d;
   text-decoration: none;
   font-weight: bold;
-  margin: 0 14px;
+  margin: 0 16px;
 }
 
 #menu a:hover {
   text-decoration: underline;
 }
 
-.container {
+/* Thân trang 3 cột */
+.bang-bo-cuc {
   width: 100%;
-  display: table;
-  table-layout: fixed;
+  border-collapse: collapse;
   background-color: #ffffff;
 }
 
-.left, .center, .right {
-  display: table-cell;
+.cot-trai, .cot-giua, .cot-phai {
   vertical-align: top;
   padding: 14px;
   border: 1px solid #d5e5d2;
 }
 
-.left { width: 20%; background-color: #fafdf9; }
-.center { width: 58%; }
-.right { width: 22%; background-color: #fafdf9; }
+.cot-trai {
+  width: 22%;
+  background-color: #fafdf9;
+}
 
-.left ul {
+.cot-giua {
+  width: 52%;
+}
+
+.cot-phai {
+  width: 26%;
+  background-color: #fafdf9;
+}
+
+.cot-trai ul {
   list-style-type: none;
   padding-left: 0;
 }
 
-.left li {
+.cot-trai li {
   padding: 6px 0;
   border-bottom: 1px dashed #c8dec8;
 }
 
-.left a, .news a {
+.cot-trai a, .xem-them {
   color: #2e5a39;
   text-decoration: none;
   font-weight: bold;
 }
 
-.news {
-  padding-bottom: 16px;
-  margin-bottom: 18px;
+.cot-trai a:hover, .xem-them:hover {
+  text-decoration: underline;
+}
+
+/* Bài viết & ảnh */
+.bai-viet, .the-phai {
+  padding-bottom: 14px;
+  margin-bottom: 16px;
   border-bottom: 1px solid #d5e5d2;
 }
 
-.anh-bai {
+.bang-bo-cuc img, .anh-full {
   width: 100%;
   height: auto;
   display: block;
   margin: 8px 0;
 }
 
-.feature {
-  margin-bottom: 14px;
-  padding-bottom: 10px;
-  border-bottom: 1px dashed #c8dec8;
+h2 {
+  color: #2e5a39;
+  border-bottom: 2px solid #dcebd9;
+  padding-bottom: 4px;
+  margin-top: 4px;
 }
 
-#footer {
+h3 {
+  color: #24472d;
+  margin-bottom: 6px;
+}
+
+/* Chân trang chia 2 cột */
+.chan-trang {
+  width: 100%;
+  border-collapse: collapse;
   background-color: #52785b;
   color: #ffffff;
-  display: table;
-  width: 100%;
-  table-layout: fixed;
 }
 
-.footer-left, .footer-right {
-  display: table-cell;
+.chan-trai, .chan-phai {
   vertical-align: top;
   padding: 14px 20px;
+  border-top: 2px solid #3d5c44;
 }
 
-.footer-left { width: 55%; }
-.footer-right { width: 45%; }
+.chan-trai {
+  width: 55%;
+}
 
-#footer a {
+.chan-phai {
+  width: 45%;
+}
+
+.chan-trang a {
   color: #e4f2e2;
   text-decoration: none;
 }
 
-form label {
-  display: block;
-  margin-top: 8px;
-  font-weight: bold;
-}
-
-input[type="text"], input[type="email"], select, textarea {
-  width: 95%;
-  padding: 6px;
-  margin-top: 4px;
-  border: 1px solid #9db89a;
-}
-
-button, input[type="submit"] {
-  margin-top: 10px;
-  padding: 7px 14px;
-  background-color: #52785b;
-  color: #ffffff;
-  border: none;
+.chan-trang a:hover {
+  text-decoration: underline;
 }
