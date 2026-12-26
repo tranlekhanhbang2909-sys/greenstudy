@@ -1,128 +1,171 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=1024">
-    <title>GREEN STUDY - Trang chủ</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>GREEN STUDY - Trang chủ</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="khung-trang">
-
-    <div id="header">
-        <img src="logo.png" alt="Logo GREEN STUDY" class="logo">
-        <div class="header-text">
-            <span class="site-name">GREEN STUDY</span>
-            <span class="site-slogan">Góc học tập xanh – Tiến bộ mỗi ngày</span>
-        </div>
-    </div>
-
-    <div class="banner">
-        <a href="index.html"><img src="banner.jpg" alt="Banner GREEN STUDY"></a>
+  <!-- PHẦN ĐẦU -->
+  <div id="header">
+    <div id="logo-box">
+      <img src="images/logo-greenstudy.png" alt="Logo GREEN STUDY" width="60" height="60">
+      <h1>GREEN STUDY</h1>
+      <p>Góc học tập xanh - Nhóm học sinh trung học</p>
     </div>
 
     <div id="menu">
-        <a href="index.html">TRANG CHỦ</a>
-        <a href="hoctap.html">GÓC HỌC TẬP</a>
-        <a href="camnang.html">CẨM NANG</a>
+      <a href="index.html">Trang chủ</a>
+      <a href="hoctap.html">Học tập</a>
+      <a href="camnang.html">Cẩm nang</a>
+      <a href="#footer">Liên hệ</a>
     </div>
 
-    <table class="bang-bo-cuc">
+    <img src="images/banner-greenstudy.jpg" alt="Banner GREEN STUDY" class="banner">
+  </div>
+
+  <!-- PHẦN THÂN -->
+  <div id="left">
+    <h3>Danh mục</h3>
+    <ul>
+      <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <li><a href="#bai-viet">Bài viết chính</a></li>
+      <li><a href="#tin-noi-bat">Tin nổi bật</a></li>
+      <li><a href="#mon-hoc">Môn học</a></li>
+    </ul>
+    <h3>Trang con</h3>
+    <ul>
+      <li><a href="hoctap.html">Học tập</a></li>
+      <li><a href="camnang.html">Cẩm nang</a></li>
+    </ul>
+  </div>
+
+  <div id="content">
+    <div id="gioi-thieu" class="box">
+      <h2>Giới thiệu dự án GREEN STUDY</h2>
+      <p>GREEN STUDY là website học tập do nhóm học sinh lớp 12B1 xây dựng nhằm tạo một không gian chia sẻ tài liệu, phương pháp học hiệu quả và khuyến khích thói quen học tập chủ động, khoa học. Website được thiết kế đơn giản, rõ ràng theo đúng 3 phần: phần đầu có logo, thanh menu và banner; phần thân gồm danh mục bên trái, nội dung chính ở giữa và liên kết nhanh bên phải; phần chân chứa thông tin liên hệ và các liên kết về trang chủ, trang con.</p>
+      <p>Thông qua các chuyên mục như bài viết học nhóm, lập kế hoạch, phương pháp ghi nhớ, góc tài liệu và cẩm nang ôn thi, người đọc có thể dễ dàng tra cứu thông tin cần thiết cho quá trình học tập hằng ngày ở bậc THPT.</p>
+    </div>
+
+    <div id="bai-viet">
+      <h2>Bài viết &amp; phương pháp</h2>
+
+      <div class="card">
+        <img src="images/bai1-nhom.jpg" alt="Hoạt động nhóm" width="150">
+        <h3>Bài 1: Thảo luận và học nhóm</h3>
+        <p>Trao đổi, giải đáp bài tập và phân chia nhiệm vụ cùng nhóm giúp mỗi thành viên nắm chắc phần việc của mình. Khi làm dự án học tập, cả nhóm nên thống nhất chủ đề, phân công rõ người tìm nội dung, người làm giao diện, người kiểm tra lỗi chính tả và liên kết. Việc góp ý thẳng thắn và sửa bài cùng nhau giúp sản phẩm hoàn thiện hơn trước khi nộp.</p>
+        <p><a href="hoctap.html">Chi tiết</a></p>
+      </div>
+
+      <div class="card">
+        <img src="images/bai2-kehoach.jpg" alt="Lập kế hoạch học tập" width="150">
+        <h3>Bài 2: Cách lập kế hoạch học tập</h3>
+        <p>Xác định mục tiêu, sắp xếp thời gian hợp lý và hoàn thành từng nhiệm vụ sẽ giúp bạn chủ động hơn trong học tập. Thay vì học dồn vào sát ngày kiểm tra, bạn nên chia nhỏ nội dung theo từng buổi trong tuần, ưu tiên môn trọng tâm hoặc phần kiến thức còn yếu. Ghi chép lại những việc đã xong sẽ giúp theo dõi tiến độ dễ dàng hơn.</p>
+        <p><a href="hoctap.html">Chi tiết</a></p>
+      </div>
+
+      <div class="card">
+        <img src="images/bai3-ghinho.jpg" alt="Phương pháp ghi nhớ" width="150">
+        <h3>Bài 3: Phương pháp ghi nhớ kiến thức</h3>
+        <p>Ghi chú bằng sơ đồ tư duy, chia nhỏ nội dung và tự kiểm tra là những cách giúp ghi nhớ bài học tốt hơn. Sau mỗi tiết học, bạn có thể viết lại các từ khóa chính, tự đặt câu hỏi ngắn rồi kiểm tra lại trong sách giáo khoa để xem mình đã hiểu đúng bản chất hay chưa.</p>
+        <p><a href="camnang.html">Chi tiết</a></p>
+      </div>
+    </div>
+
+    <div id="tin-noi-bat">
+      <h2>Phần tin nổi bật</h2>
+      <table border="1" cellpadding="8" width="100%">
         <tr>
-            <td class="cot-trai">
-                <h2>DANH MỤC</h2>
-                <ul>
-                    <li><a href="hoctap.html">Tin học đường</a></li>
-                    <li><a href="hoctap.html">Toán học</a></li>
-                    <li><a href="hoctap.html">Ngữ văn</a></li>
-                    <li><a href="hoctap.html">Tiếng Anh</a></li>
-                    <li><a href="hoctap.html">Khoa học</a></li>
-                </ul>
-
-                <h2>GIỚI THIỆU</h2>
-                <p>GREEN STUDY là không gian chia sẻ kiến thức, tài liệu và kinh nghiệm học tập dành cho học sinh trung học. Trang web hướng tới việc tổng hợp phương pháp học tập rõ ràng, dễ áp dụng cho từng môn học.</p>
-                <p>Người học có thể theo dõi các bài viết trọng tâm, rèn kỹ năng lập kế hoạch và tự đánh giá tiến độ qua từng tuần.</p>
-
-                <h2>LƯU Ý NHỎ</h2>
-                <p>Ưu tiên hiểu bản chất trước khi luyện đề; ghi lại lỗi sai để tránh lặp lại ở các bài kiểm tra tiếp theo.</p>
-            </td>
-
-            <td class="cot-giua">
-                <h2>TIN CHÍNH</h2>
-
-                <div class="bai-viet">
-                    <img src="anh1.jpg" alt="Học sinh học nhóm">
-                    <h3>Bài 1: Bí quyết học tập hiệu quả</h3>
-                    <p>Học tập hiệu quả không chỉ phụ thuộc vào thời gian ngồi bàn mà còn ở cách tổ chức kiến thức. Hãy lập thời gian biểu, giữ sự tập trung trong từng phiên học và ôn tập thường xuyên sau mỗi tiết.</p>
-                    <p>Khi trao đổi nhóm, mỗi bạn nên chuẩn bị trước câu hỏi để buổi thảo luận đi thẳng vào trọng tâm và tiết kiệm thời gian.</p>
-                    <a href="hoctap.html" class="xem-them">Xem chi tiết &rarr;</a>
-                </div>
-
-                <div class="bai-viet">
-                    <img src="anh2.jpg" alt="Lập kế hoạch học tập">
-                    <h3>Bài 2: Cách lập kế hoạch học tập</h3>
-                    <p>Xác định mục tiêu cụ thể theo tuần, sắp xếp thời gian hợp lý cho các môn còn yếu và chia nhỏ nhiệm vụ sẽ giúp bạn chủ động hơn trong học tập.</p>
-                    <p>Cuối ngày, dành vài phút đánh dấu phần đã hoàn thành và điều chỉnh khối lượng bài cho ngày hôm sau để không bị quá tải.</p>
-                    <a href="hoctap.html" class="xem-them">Xem chi tiết &rarr;</a>
-                </div>
-
-                <div class="bai-viet">
-                    <img src="anh3.jpg" alt="Phương pháp ghi nhớ">
-                    <h3>Bài 3: Phương pháp ghi nhớ kiến thức</h3>
-                    <p>Ghi chú bằng sơ đồ tư duy, chia nhỏ nội dung thành các ý chính và tự kiểm tra lại sau 24 giờ là những cách giúp ghi nhớ bài học bền vững hơn.</p>
-                    <p>Với công thức hoặc khái niệm dễ nhầm, nên đặt ví dụ gắn với đời sống hoặc bài tập thực hành để dễ nhớ lâu.</p>
-                    <a href="camnang.html" class="xem-them">Xem chi tiết &rarr;</a>
-                </div>
-            </td>
-
-            <td class="cot-phai">
-                <h2>TIN NỔI BẬT</h2>
-
-                <div class="the-phai">
-                    <img src="anh4.jpg" alt="Góc tài liệu">
-                    <h3>Góc tài liệu</h3>
-                    <p>Tổng hợp tài liệu tham khảo, bảng tóm tắt công thức và đề cương ôn tập bám sát chương trình.</p>
-                </div>
-
-                <div class="the-phai">
-                    <img src="anh5.jpg" alt="Học tập mỗi ngày">
-                    <h3>Học tập mỗi ngày</h3>
-                    <p>Duy trì thói quen đọc sách, làm bài ngắn và rà soát sổ tay lỗi sai để trau dồi kiến thức đều đặn.</p>
-                </div>
-
-                <div class="the-phai">
-                    <img src="anh6.jpg" alt="Mẹo ôn thi">
-                    <h3>Mẹo ôn thi</h3>
-                    <p>Chia thời gian ôn tập theo từng giai đoạn, hệ thống kiến thức cốt lõi và giữ nhịp nghỉ ngơi hợp lý.</p>
-                </div>
-
-                <div class="the-phai">
-                    <h3>Góc trao đổi lớp</h3>
-                    <p>Tổng hợp câu hỏi hay gặp và kinh nghiệm trình bày bài kiểm tra, báo cáo thực hành của học sinh.</p>
-                </div>
-
-                <p><a href="camnang.html" class="xem-them">Khám phá cẩm nang &rarr;</a></p>
-            </td>
+          <td>
+            <img src="images/goc-tailieu.jpg" alt="Góc tài liệu" width="100%">
+            <h3>Góc tài liệu</h3>
+            <p>Tổng hợp tài liệu tham khảo và đề cương ôn tập các môn học, sắp xếp theo từng chủ đề để dễ tìm lại khi ôn kiểm tra.</p>
+          </td>
+          <td>
+            <img src="images/hoc-moi-ngay.jpg" alt="Học tập mỗi ngày" width="100%">
+            <h3>Học tập mỗi ngày</h3>
+            <p>Duy trì thói quen học tập và trau dồi kiến thức mỗi ngày thông qua các khung giờ ngắn nhưng đều đặn.</p>
+          </td>
+          <td>
+            <img src="images/meo-on-thi.jpg" alt="Mẹo ôn thi" width="100%">
+            <h3>Mẹo ôn thi</h3>
+            <p>Chia thời gian ôn tập hợp lý, luyện bài tập và hệ thống kiến thức trước kỳ thi để giảm áp lực.</p>
+          </td>
         </tr>
-    </table>
+      </table>
+    </div>
 
-    <table class="chan-trang">
+    <div id="mon-hoc">
+      <h2>Chuyên mục môn học</h2>
+      <table border="1" cellpadding="8" width="100%">
         <tr>
-            <td class="chan-trai">
-                <p>Địa chỉ: Bình Hòa, An Giang, Việt Nam</p>
-                <p>Zalo / Facebook: Cập nhật kênh nhóm</p>
-                <p>Email: greenstudy@gmail.com</p>
-                <p>Điện thoại: Cập nhật số liên hệ</p>
-                <p>@ Bản quyền GREEN STUDY</p>
-            </td>
-            <td class="chan-phai">
-                <p><strong>Liên kết nhanh</strong></p>
-                <p><a href="index.html">Trang chủ</a> | <a href="hoctap.html">Góc học tập</a> | <a href="camnang.html">Cẩm nang</a></p>
-                <p>Danh mục: <a href="hoctap.html">Tin học đường</a>, <a href="camnang.html">Mẹo ôn thi</a></p>
-            </td>
+          <td>
+            <img src="images/tin-hoc-duong.jpg" alt="Tin học đường" width="100%">
+            <h3>Tin học đường</h3>
+            <p>Cập nhật thông báo, lịch thi, hoạt động ngoại khóa và tin tức nổi bật trong trường.</p>
+          </td>
+          <td>
+            <img src="images/toan-hoc.jpg" alt="Toán học" width="100%">
+            <h3>Toán học</h3>
+            <p>Công thức trọng tâm, dạng bài cơ bản đến nâng cao và mẹo giải nhanh.</p>
+          </td>
+          <td>
+            <img src="images/ngu-van.jpg" alt="Ngữ văn" width="100%">
+            <h3>Ngữ văn</h3>
+            <p>Dàn ý nghị luận, phân tích tác phẩm và kỹ năng viết đoạn văn mạch lạc.</p>
+          </td>
         </tr>
-    </table>
+        <tr>
+          <td>
+            <img src="images/tieng-anh.jpg" alt="Tiếng Anh" width="100%">
+            <h3>Tiếng Anh</h3>
+            <p>Từ vựng theo chủ đề, ngữ pháp cốt lõi và luyện nghe - đọc hiểu hằng ngày.</p>
+          </td>
+          <td>
+            <img src="images/khoa-hoc.jpg" alt="Khoa học" width="100%">
+            <h3>Khoa học</h3>
+            <p>Kiến thức thực nghiệm, hiện tượng tự nhiên và ứng dụng đời sống dễ hiểu.</p>
+          </td>
+          <td>
+            <h3>Ghi chú chung</h3>
+            <p>Ưu tiên bám sát sách giáo khoa, làm lại các câu sai và trao đổi với bạn học khi gặp phần khó.</p>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
 
-</div>
+  <div id="right">
+    <h3>Liên kết nhanh</h3>
+    <p>Dự án GREEN STUDY - Nhóm 12B1.</p>
+    <p><a href="hoctap.html">Xem góc học tập</a></p>
+    <p><a href="camnang.html">Xem cẩm nang</a></p>
+    <h3>Gợi ý mỗi ngày</h3>
+    <p>Dành 15 phút đọc lại từ khóa, xem ví dụ mẫu và tự giải một vài câu hỏi ngắn để giữ nhịp học.</p>
+  </div>
+
+  <!-- PHẦN CHÂN -->
+  <div id="footer">
+    <table width="100%" cellpadding="8">
+      <tr>
+        <td width="60%">
+          <p><strong>GREEN STUDY</strong> - Dự án học tập nhóm 12B1</p>
+          <p>Địa chỉ: Trường THPT - An Giang</p>
+          <p>Zalo / Facebook: Cập nhật theo nhóm</p>
+          <p>Email: greenstudy.12b1@example.com</p>
+          <p>Điện thoại: Cập nhật theo nhóm</p>
+          <p>Bản quyền: Nhóm GREEN STUDY</p>
+        </td>
+        <td width="40%">
+          <p><strong>Liên kết trang</strong></p>
+          <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="hoctap.html">Học tập</a></li>
+            <li><a href="camnang.html">Cẩm nang</a></li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+  </div>
 </body>
 </html>
