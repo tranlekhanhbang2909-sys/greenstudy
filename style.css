@@ -48,7 +48,7 @@ body {
 }
 
 #left-cell {
-  width: 18%;
+  width: 24%;
   background-color: #ffffff;
   border: 1px solid #b9d2b4;
   padding: 10px;
@@ -56,15 +56,7 @@ body {
 }
 
 #center-cell {
-  width: 64%;
-  vertical-align: top;
-}
-
-#right-cell {
-  width: 18%;
-  background-color: #ffffff;
-  border: 1px solid #b9d2b4;
-  padding: 10px;
+  width: 76%;
   vertical-align: top;
 }
 
@@ -89,6 +81,10 @@ body {
   margin-bottom: 6px;
 }
 
+.card-text {
+  overflow: hidden;
+}
+
 .grid-table {
   width: 100%;
   background-color: #ffffff;
@@ -97,11 +93,18 @@ body {
   margin-bottom: 12px;
 }
 
-.grid-table td {
+.grid-table td,
+.grid-table th {
   border: 1px solid #b9d2b4;
   padding: 8px;
   vertical-align: top;
   word-wrap: break-word;
+}
+
+.grid-table th {
+  background-color: #dcebd9;
+  color: #2c4c35;
+  text-align: left;
 }
 
 h2, h3 {
